@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Completed projects — Slider</title>
+
+    <!-- Fonts (как в макете) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Yeseva+One&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<main class="page">
+    <section class="projects" aria-label="Completed projects slider">
+        <div class="projects__container">
+
+            <!-- Табы-ссылки над изображением -->
+            <nav class="projects__tabs" aria-label="Projects navigation">
+                <button class="projects__tab is-active" type="button" data-slide="0">
+                    Rostov-on-Don, Admiral
+                </button>
+                <button class="projects__tab" type="button" data-slide="1">
+                    Sochi Thieves
+                </button>
+                <button class="projects__tab" type="button" data-slide="2">
+                    Rostov-on-Don Patriotic
+                </button>
+            </nav>
+
+            <div class="projects__content">
+                <!-- Левая колонка с текстом -->
+                <div class="projects__info">
+                    <h2 class="projects__title">
+                        Completed<br>projects
+                        <span class="projects__title-line" aria-hidden="true"></span>
+                    </h2>
+
+                    <p class="projects__desc" id="project-desc">
+                        Only a small part of the work performed by our company is presented on the site.
+                        For 14 years on in the construction market we have made happy more than 1000 families
+                    </p>
+
+                    <dl class="projects__meta" aria-label="Project details">
+                        <div class="projects__meta-item">
+                            <dt class="projects__meta-label">City:</dt>
+                            <dd class="projects__meta-value" id="project-city">Rostov-on-Don Patriotic</dd>
+                        </div>
+
+                        <div class="projects__meta-item">
+                            <dt class="projects__meta-label">Apartment area:</dt>
+                            <dd class="projects__meta-value" id="project-area">93 m2</dd>
+                        </div>
+
+                        <div class="projects__meta-item">
+                            <dt class="projects__meta-label">Repair time:</dt>
+                            <dd class="projects__meta-value" id="project-time">3 months</dd>
+                        </div>
+
+                        <div class="projects__meta-item">
+                            <dt class="projects__meta-label">Repair Cost:</dt>
+                            <dd class="projects__meta-value" id="project-cost">Upon request</dd>
+                        </div>
+                    </dl>
+
+                    <!-- Управление: стрелки + точки -->
+                    <div class="projects__controls" aria-label="Slider controls">
+                        <button class="projects__arrow projects__arrow--prev" type="button" aria-label="Previous slide"></button>
+
+                        <div class="projects__dots" role="tablist" aria-label="Slide dots">
+                            <button class="projects__dot is-active" type="button" data-slide="0" aria-label="Slide 1"></button>
+                            <button class="projects__dot" type="button" data-slide="1" aria-label="Slide 2"></button>
+                            <button class="projects__dot" type="button" data-slide="2" aria-label="Slide 3"></button>
+                        </div>
+
+                        <button class="projects__arrow projects__arrow--next" type="button" aria-label="Next slide"></button>
+                    </div>
+                </div>
+
+                <!-- Правая колонка: картинка -->
+                <div class="projects__media">
+                    <div class="projects__image-wrap">
+                        <img class="projects__image" id="project-image" src="img/slide1.jpg" alt="Project photo" />
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
